@@ -1,0 +1,14 @@
+[
+    {
+        "id": "1",
+        "nome": "Piratas do Caribe",
+        "genero": "Aventura",
+        "foto": "http://200.236.3.97/imagens/piratas.jpeg"
+    },
+    {
+        "id": "10",
+        "nome": "La La Land",
+        "genero": "Musical",
+        "foto": "http://200.236.3.97/imagens/land.jpeg"
+    }
+]
